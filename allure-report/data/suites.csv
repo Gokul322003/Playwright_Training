@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","30005","@regression OrangeHRM1 Add manual users User- All TCs: TC1","chromium","2026-04-09","broken","2026-04-09","Admin -OrangeHRM @Smoke","Orange_HRM_testcases.spec.js","",""
+"","30003","@regression OrangeHRM1 Add manual users User- All TCs: TC4","chromium","2026-04-09","broken","2026-04-09","Admin -OrangeHRM @Smoke","Orange_HRM_testcases.spec.js","",""
+"","10260","Demo Web Ship @Smoke","chromium","2026-04-09","passed","2026-04-09","","Demo_Web_Shop.spec.js","",""
+"","30011","@regression OrangeHRM1 Add manual users User- All TCs: TC2","chromium","2026-04-09","broken","2026-04-09","Admin -OrangeHRM @Smoke","Orange_HRM_testcases.spec.js","",""
+"","30012","@regression OrangeHRM1 Add manual users User- All TCs: TC3","chromium","2026-04-09","broken","2026-04-09","Admin -OrangeHRM @Smoke","Orange_HRM_testcases.spec.js","",""
+"","17202","@regression OrangeHRM1 Add manual users User- All TCs: TC5","chromium","2026-04-09","passed","2026-04-09","Admin -OrangeHRM @Smoke","Orange_HRM_testcases.spec.js","",""

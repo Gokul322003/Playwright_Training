@@ -1,0 +1,213 @@
+{
+  "runId": "run-1775722163062",
+  "timestamp": "2026-04-09T08:09:23.062Z",
+  "tests": {
+    "[chromium] Web_order_data_from_csv.spec.js::WebOrder App - Login Test -Excel @smoke- TC1": {
+      "testId": "[chromium] Web_order_data_from_csv.spec.js::WebOrder App - Login Test -Excel @smoke- TC1",
+      "title": "WebOrder App - Login Test -Excel @smoke- TC1",
+      "file": "Web_order_data_from_csv.spec.js",
+      "status": "timedOut",
+      "duration": 30015,
+      "retry": 0,
+      "error": "Test timeout of 30000ms exceeded.",
+      "steps": [
+        {
+          "title": "Launch browser",
+          "duration": 353,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 362,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/samples/TestComplete11/WebOrders/Login.aspx\"",
+          "duration": 1294,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Fill \"Tester\" locator('#ctl00_MainContent_username')",
+          "duration": 53,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"test\" locator('#ctl00_MainContent_password')",
+          "duration": 27,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('#ctl00_MainContent_login_button')",
+          "duration": -1,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [],
+        "traces": [
+          "./traces/[chromium] Web_order_data_from_csv.spec.js____WebOrder App - Login Test -Excel @smoke- TC1-trace-0.zip"
+        ],
+        "custom": [
+          {
+            "name": "error-context",
+            "contentType": "text/markdown",
+            "path": "C:\\Playwright_Js_Training\\test-results\\Web_order_data_from_csv-Re-4a8bd-ogin-Test--Excel-smoke--TC1-chromium\\error-context.md"
+          }
+        ]
+      }
+    },
+    "[chromium] Web_order_data_from_csv.spec.js::WebOrder App - Login Test -Excel @smoke- TC2": {
+      "testId": "[chromium] Web_order_data_from_csv.spec.js::WebOrder App - Login Test -Excel @smoke- TC2",
+      "title": "WebOrder App - Login Test -Excel @smoke- TC2",
+      "file": "Web_order_data_from_csv.spec.js",
+      "status": "passed",
+      "duration": 484,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Launch browser",
+          "duration": 323,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 321,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/samples/TestComplete11/WebOrders/Login.aspx\"",
+          "duration": 1178,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Fill \"Tester1\" locator('#ctl00_MainContent_username')",
+          "duration": 52,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"test\" locator('#ctl00_MainContent_password')",
+          "duration": 25,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('#ctl00_MainContent_login_button')",
+          "duration": 322,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [],
+        "traces": [
+          "./traces/[chromium] Web_order_data_from_csv.spec.js____WebOrder App - Login Test -Excel @smoke- TC2-trace-0.zip"
+        ],
+        "custom": []
+      }
+    },
+    "[chromium] Web_order_data_from_csv.spec.js::WebOrder App - Login Test -Excel @smoke- TC3": {
+      "testId": "[chromium] Web_order_data_from_csv.spec.js::WebOrder App - Login Test -Excel @smoke- TC3",
+      "title": "WebOrder App - Login Test -Excel @smoke- TC3",
+      "file": "Web_order_data_from_csv.spec.js",
+      "status": "passed",
+      "duration": 530,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Fill \"Tester\" locator('#ctl00_MainContent_username')",
+          "duration": 31,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"       \" locator('#ctl00_MainContent_password')",
+          "duration": 28,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('#ctl00_MainContent_login_button')",
+          "duration": 337,
+          "category": "pw:api",
+          "isSlowest": true
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [],
+        "traces": [
+          "./traces/[chromium] Web_order_data_from_csv.spec.js____WebOrder App - Login Test -Excel @smoke- TC3-trace-0.zip"
+        ],
+        "custom": []
+      }
+    },
+    "[chromium] Web_order_data_from_csv.spec.js::WebOrder App - Login Test -Excel @smoke- TC4": {
+      "testId": "[chromium] Web_order_data_from_csv.spec.js::WebOrder App - Login Test -Excel @smoke- TC4",
+      "title": "WebOrder App - Login Test -Excel @smoke- TC4",
+      "file": "Web_order_data_from_csv.spec.js",
+      "status": "passed",
+      "duration": 548,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Fill \"        \" locator('#ctl00_MainContent_username')",
+          "duration": 18,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"test\" locator('#ctl00_MainContent_password')",
+          "duration": 13,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('#ctl00_MainContent_login_button')",
+          "duration": 343,
+          "category": "pw:api",
+          "isSlowest": true
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [],
+        "traces": [
+          "./traces/[chromium] Web_order_data_from_csv.spec.js____WebOrder App - Login Test -Excel @smoke- TC4-trace-0.zip"
+        ],
+        "custom": []
+      }
+    },
+    "[chromium] Web_order_data_from_csv.spec.js::WebOrder App - Login Test -Excel @smoke- TC5": {
+      "testId": "[chromium] Web_order_data_from_csv.spec.js::WebOrder App - Login Test -Excel @smoke- TC5",
+      "title": "WebOrder App - Login Test -Excel @smoke- TC5",
+      "file": "Web_order_data_from_csv.spec.js",
+      "status": "passed",
+      "duration": 570,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Fill \"Tester\" locator('#ctl00_MainContent_username')",
+          "duration": 30,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"test1\" locator('#ctl00_MainContent_password')",
+          "duration": 22,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('#ctl00_MainContent_login_button')",
+          "duration": 315,
+          "category": "pw:api",
+          "isSlowest": true
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [],
+        "traces": [
+          "./traces/[chromium] Web_order_data_from_csv.spec.js____WebOrder App - Login Test -Excel @smoke- TC5-trace-0.zip"
+        ],
+        "custom": []
+      }
+    }
+  }
+}

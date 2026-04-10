@@ -1,0 +1,304 @@
+{
+  "runs": [
+    {
+      "runId": "run-1775717951983",
+      "timestamp": "2026-04-09T06:59:11.983Z"
+    },
+    {
+      "runId": "run-1775722163062",
+      "timestamp": "2026-04-09T08:09:23.062Z"
+    }
+  ],
+  "tests": {
+    "[chromium] Demo_Web_Shop.spec.js::Demo Web Ship @Smoke": [
+      {
+        "passed": true,
+        "duration": 10892,
+        "timestamp": "2026-04-09T07:05:17.237Z",
+        "runId": "run-1775717951983",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Orange_HRM_testcases.spec.js::@regression OrangeHRM1 Add manual users User- All TCs: TC1": [
+      {
+        "passed": false,
+        "duration": 30005,
+        "timestamp": "2026-04-09T07:05:17.237Z",
+        "runId": "run-1775717951983",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Orange_HRM_testcases.spec.js::@regression OrangeHRM1 Add manual users User- All TCs: TC2": [
+      {
+        "passed": true,
+        "duration": 22327,
+        "timestamp": "2026-04-09T07:05:17.237Z",
+        "runId": "run-1775717951983",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Orange_HRM_testcases.spec.js::@regression OrangeHRM1 Add manual users User- All TCs: TC3": [
+      {
+        "passed": false,
+        "duration": 30143,
+        "timestamp": "2026-04-09T07:05:17.237Z",
+        "runId": "run-1775717951983",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Orange_HRM_testcases.spec.js::@regression OrangeHRM1 Add manual users User- All TCs: TC4": [
+      {
+        "passed": true,
+        "duration": 13330,
+        "timestamp": "2026-04-09T07:05:17.237Z",
+        "runId": "run-1775717951983",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Orange_HRM_testcases.spec.js::@regression OrangeHRM1 Add manual users User- All TCs: TC5": [
+      {
+        "passed": true,
+        "duration": 12307,
+        "timestamp": "2026-04-09T07:05:17.237Z",
+        "runId": "run-1775717951983",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Orange_HRM_testcases.spec.js::@regression OrangeHRM1 Add manual users User- All TCs: TC6": [
+      {
+        "passed": true,
+        "duration": 12482,
+        "timestamp": "2026-04-09T07:05:17.237Z",
+        "runId": "run-1775717951983",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Orange_HRM_testcases.spec.js::@regression OrangeHRM1 Add manual users User- All TCs: TC7": [
+      {
+        "passed": true,
+        "duration": 12797,
+        "timestamp": "2026-04-09T07:05:17.237Z",
+        "runId": "run-1775717951983",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Orange_HRM_testcases.spec.js::@regression OrangeHRM1 Add manual users User- All TCs: TC8": [
+      {
+        "passed": false,
+        "duration": 30149,
+        "timestamp": "2026-04-09T07:05:17.237Z",
+        "runId": "run-1775717951983",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Orange_HRM_testcases.spec.js::@regression OrangeHRM1 Add manual users User- All TCs: TC9": [
+      {
+        "passed": true,
+        "duration": 12869,
+        "timestamp": "2026-04-09T07:05:17.237Z",
+        "runId": "run-1775717951983",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Read_data_from_json.spec.js::OrangeHRM Login @smoke 0: Admin - admin123": [
+      {
+        "passed": true,
+        "duration": 6229,
+        "timestamp": "2026-04-09T07:05:17.237Z",
+        "runId": "run-1775717951983",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Read_data_from_json.spec.js::OrangeHRM Login @smoke 1: Admin - admin123": [
+      {
+        "passed": true,
+        "duration": 6601,
+        "timestamp": "2026-04-09T07:05:17.237Z",
+        "runId": "run-1775717951983",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Read_data_from_json.spec.js::OrangeHRM Login @smoke 2: Admin - admin123": [
+      {
+        "passed": true,
+        "duration": 6893,
+        "timestamp": "2026-04-09T07:05:17.237Z",
+        "runId": "run-1775717951983",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Read_data_from_json.spec.js::OrangeHRM Login @smoke 3: Admin - admin123": [
+      {
+        "passed": true,
+        "duration": 6930,
+        "timestamp": "2026-04-09T07:05:17.237Z",
+        "runId": "run-1775717951983",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Web_order_data_from_csv.spec.js::WebOrder App - Login Test -Excel @smoke- TC1": [
+      {
+        "passed": false,
+        "duration": 30017,
+        "timestamp": "2026-04-09T07:05:17.237Z",
+        "runId": "run-1775717951983",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 30015,
+        "timestamp": "2026-04-09T08:10:07.607Z",
+        "runId": "run-1775722163062",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Web_order_data_from_csv.spec.js::WebOrder App - Login Test -Excel @smoke- TC2": [
+      {
+        "passed": true,
+        "duration": 613,
+        "timestamp": "2026-04-09T07:05:17.237Z",
+        "runId": "run-1775717951983",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 484,
+        "timestamp": "2026-04-09T08:10:07.607Z",
+        "runId": "run-1775722163062",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Web_order_data_from_csv.spec.js::WebOrder App - Login Test -Excel @smoke- TC3": [
+      {
+        "passed": true,
+        "duration": 558,
+        "timestamp": "2026-04-09T07:05:17.237Z",
+        "runId": "run-1775717951983",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 530,
+        "timestamp": "2026-04-09T08:10:07.607Z",
+        "runId": "run-1775722163062",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Web_order_data_from_csv.spec.js::WebOrder App - Login Test -Excel @smoke- TC4": [
+      {
+        "passed": true,
+        "duration": 569,
+        "timestamp": "2026-04-09T07:05:17.237Z",
+        "runId": "run-1775717951983",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 548,
+        "timestamp": "2026-04-09T08:10:07.607Z",
+        "runId": "run-1775722163062",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Web_order_data_from_csv.spec.js::WebOrder App - Login Test -Excel @smoke- TC5": [
+      {
+        "passed": true,
+        "duration": 546,
+        "timestamp": "2026-04-09T07:05:17.237Z",
+        "runId": "run-1775717951983",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 570,
+        "timestamp": "2026-04-09T08:10:07.607Z",
+        "runId": "run-1775722163062",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Web_order_price_comparsion.spec.js::Validate and order product: MyMoney": [
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-04-09T07:05:17.237Z",
+        "runId": "run-1775717951983",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Web_order_price_comparsion.spec.js::Validate and order product: FamilyAlbum": [
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-04-09T07:05:17.237Z",
+        "runId": "run-1775717951983",
+        "skipped": true,
+        "retry": 0
+      }
+    ],
+    "[chromium] Web_order_price_comparsion.spec.js::Validate and order product: ScreenSaver": [
+      {
+        "passed": false,
+        "duration": 0,
+        "timestamp": "2026-04-09T07:05:17.237Z",
+        "runId": "run-1775717951983",
+        "skipped": true,
+        "retry": 0
+      }
+    ]
+  },
+  "summaries": [
+    {
+      "runId": "run-1775717951983",
+      "timestamp": "2026-04-09T06:59:11.983Z",
+      "total": 22,
+      "passed": 15,
+      "failed": 5,
+      "skipped": 2,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 365255,
+      "passRate": 68
+    },
+    {
+      "runId": "run-1775722163062",
+      "timestamp": "2026-04-09T08:09:23.062Z",
+      "total": 5,
+      "passed": 4,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 44544,
+      "passRate": 80
+    }
+  ],
+  "runFiles": {
+    "run-1775717951983": "./history-runs/run-1775717951983.json",
+    "run-1775722163062": "./history-runs/run-1775722163062.json"
+  }
+}
